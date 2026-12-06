@@ -6,10 +6,10 @@
 
 
 
-answer = ...
+answer = 10422
 
 #
 
 from tests.conftest import result_register
 if answer is not Ellipsis:
-    print(result_register(6, 65, answer, '5f93f983524def3dca464469d2cf9f3e'))
+    print(result_register(9, 18, answer, '67388f1834f7d6243b753ec33584a8df'))
