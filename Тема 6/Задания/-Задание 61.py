@@ -1,11 +1,11 @@
 from turtle import *
 tracer(0)
 k = 20
-x = 5
+x = 31
 down()
 fd((x+2)*k)
 for i in range(4):
-    fd(x)
+    fd(x*k)
     rt(90)
     fd((x+2)*k)
 rt(90)
@@ -25,7 +25,7 @@ done()
 
 
 
-answer = 45
+answer = 31
 
 #
 
