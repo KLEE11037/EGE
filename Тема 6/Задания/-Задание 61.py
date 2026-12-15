@@ -1,7 +1,7 @@
 from turtle import *
 tracer(0)
 k = 20
-x = 31
+x = 3
 down()
 fd((x+2)*k)
 for i in range(4):
@@ -25,7 +25,7 @@ done()
 
 
 
-answer = 31
+answer = 15
 
 #
 
