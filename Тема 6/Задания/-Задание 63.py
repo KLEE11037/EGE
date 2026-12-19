@@ -1,7 +1,7 @@
 from turtle import *
 tracer(0)
 screensize(200,200)
-k = 20
+k = 15
 down()
 for x in range(7):
     fd(17*k)
@@ -15,13 +15,13 @@ fd(6*k)
 lt(90)
 down()
 for x in range (7):
-    fd(100*k)
+    fd(278*k)
     rt(90)
-    fd(200*k)
+    fd(345*k)
     rt(90)
 up()
-for x in range(-20,20):
-    for y in range (-20, 20):
+for x in range(-30,30):
+    for y in range (-30, 30):
         setpos(x*k,y*k)
         dot(3,)
 exitonclick()
@@ -32,7 +32,7 @@ exitonclick()
 
 
 
-answer = 294
+answer = 96447
 
 #
 
